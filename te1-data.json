@@ -147,6 +147,57 @@
         "faq-13",
         "faq-14"
       ]
+    },
+    {
+      "id": "vid-4",
+      "title": "Fundamental Trigonometric Identities: Reciprocal, Quotient, and Pythagorean Identities",
+      "url": "https://youtu.be/OmJ5fxyXrfg",
+      "description": "Introduces the reciprocal, quotient, and Pythagorean identities, and shows where sin²θ + cos²θ = 1 comes from on the unit circle.",
+      "category": "sum-and-difference",
+      "relatedFaqs": [
+        "faq-1",
+        "faq-2"
+      ]
+    },
+    {
+      "id": "vid-5",
+      "title": "Sum and Difference Identities for Sine",
+      "url": "https://youtu.be/hiNDDQyee2E",
+      "description": "Shows why sin(A + B) is not sin A + sin B, and uses the sum and difference formulas for sine to find exact values.",
+      "category": "sum-and-difference",
+      "relatedFaqs": [
+        "faq-3"
+      ]
+    },
+    {
+      "id": "vid-6",
+      "title": "Example: Using The Sum and Difference Identity to Determine a Cosine Function Value",
+      "url": "https://youtu.be/39sfm75pZao",
+      "description": "Finds an exact cosine value by splitting the angle into a sum or difference of special angles and using the cosine formula.",
+      "category": "sum-and-difference",
+      "relatedFaqs": [
+        "faq-15"
+      ]
+    },
+    {
+      "id": "vid-7",
+      "title": "Half Angle Identity: Determine sin(pi/8)=sin(22.5)",
+      "url": "https://youtu.be/ejVTvL4WdQA",
+      "description": "Finds sin(π/8) exactly by asking \"half of what?\", using the half-angle formula with π/4, and choosing the sign by quadrant.",
+      "category": "double-and-half",
+      "relatedFaqs": [
+        "faq-6"
+      ]
+    },
+    {
+      "id": "vid-8",
+      "title": "Example 1: Determine Double Angle Trig Function Values Given Information",
+      "url": "https://youtu.be/Mkglhc1wYYo",
+      "description": "Given one trig value and the quadrant, uses a Pythagorean identity to find the others, then the double-angle values. (Extension)",
+      "category": "double-and-half",
+      "relatedFaqs": [
+        "faq-7"
+      ]
     }
   ],
   "apps": [],
